@@ -1,0 +1,34 @@
+8==============================================================================================8
+| BASIC RULES OF CRAZY EIGHTS:                                                                 |
+|                                                                                              |
+| 1.) Two players start with a hand of seven cards, taking turns discarding cards from their   |
+|     hand which match the card atop a discard pile in either rank or suit.                    |
+|                                                                                              |
+| 2.) If a player does not possess a card which matches the top card they must pull from a     |
+|     stockpile deck of cards until either pulling a matching card or a wildcard               |
+|                                                                                              |
+| 3.) When a wildcard (typically a card with a ranking of 8*) is played, the player can choose |
+|     to change the suit of the card atop the pile to their liking (Spades, Diamonds, Clubs,   |
+|     or Hearts). A wildcard can be played at any time, regardless of the top card's suit or   |
+|     rank.                                                                                    |
+|                                                                                              |
+| 4.) If the stockpile becomes exhausted, and a player is unable to play a matching card, they |
+|     can pass their turn. Skipping to the play of the next player until they can play a       |
+|     matching card.                                                                           |
+|                                                                                              |
+| 5.) The game is played in rounds, with each round ending either when a player discards their |
+|     entire hand, or when the deck is exhausted and both players pass their turns.            |
+|     In the case of the former condition, the player who has exhausted their hand earns a     |
+|     number of points equal to the value of the opposing players hand**.                      |
+|     In the case of the latter condition, the player with the lowest value hand earns a       |
+|     number of points equal to the point difference between both players hands.               |
+|                                                                                              |
+| 6.) The game itself ends upon a player meeting or exceeding the goal amount of 100 points,   |
+|     making that player the winner of the game.                                               |
+|                                                                                              |
+|                                                                                              |
+|   *  In this version if a card with a ranking of 8 starts the discard pile, 7's become wild  |
+|      for that round.                                                                         |
+|   ** Card point values are calculated as: wildcards = 50, all court cards = 10, and all      |
+|      other cards being of face value.                                                        |
+8==============================================================================================8
